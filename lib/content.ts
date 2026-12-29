@@ -16,8 +16,8 @@ export const company = {
   // Format international sans espaces ni « + » pour l'URL wa.me.
   whatsapp: { display: "+229 97 31 39 91", intl: "22997313991" },
   address:
-    "Abomey-Calavi, Calavi Kpota, en face de l'église des Témoins de Jéhovah (côté opposé) ; locaux de ADL ÉNERGIE ET SERVICES (Deuxième bureau à droite), BP 001.",
-  mapsUrl: "https://maps.app.goo.gl/TJdJXtm8y7vbr2LeA",
+    "Abomey-Calavi, Calavi Kpota, dans la von en face du Complexe Scolaire Le Faucon, locaux de CIMA, BP 001.",
+  mapsUrl: "https://www.google.com/maps/search/?api=1&query=CIMA+SARL+Calavi+Kpota",
   // Horaires d'ouverture.
   hours: [
     { days: "Lundi – Vendredi", time: "8h00 – 18h00" },
